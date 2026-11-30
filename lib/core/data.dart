@@ -1138,6 +1138,55 @@ const a2 = Pack(
         'Yes, it was very funny.',
       ],
     ]),
+    Dialog('Reading: My day', 'قراءة: يومي', [
+      [
+        'Chaque matin, je me réveille à sept heures.',
+        'كل صباح أستيقظ في السابعة.',
+        'Every morning I wake up at seven.',
+      ],
+      [
+        'Au petit déjeuner, je bois du thé et je mange du pain.',
+        'في الفطور أشرب الشاي وآكل الخبز.',
+        'At breakfast I drink tea and eat bread.',
+      ],
+      [
+        'Ensuite, je prends le bus pour aller au travail.',
+        'بعد ذلك أركب الحافلة إلى العمل.',
+        'Then I take the bus to work.',
+      ],
+      [
+        'Le soir, je retrouve mes amis.',
+        'في المساء ألتقي بأصدقائي.',
+        'In the evening I meet my friends.',
+      ],
+      [
+        'Hier, nous sommes allés au cinéma et nous nous sommes bien amusés.',
+        'أمس ذهبنا إلى السينما وتسلّينا كثيراً.',
+        'Yesterday we went to the cinema and had a lot of fun.',
+      ],
+    ]),
+    Dialog('Reading: A trip to Paris', 'قراءة: رحلة إلى باريس', [
+      [
+        'La semaine prochaine, je vais partir à Paris.',
+        'الأسبوع القادم سأسافر إلى باريس.',
+        'Next week I am going to Paris.',
+      ],
+      [
+        'Je resterai trois nuits à l\'hôtel.',
+        'سأبقى ثلاث ليال في الفندق.',
+        'I will stay three nights at the hotel.',
+      ],
+      [
+        'Je voudrais visiter les musées et me promener au bord de la Seine.',
+        'أودّ زيارة المتاحف والتنزه على ضفاف السين.',
+        'I would like to visit museums and walk by the Seine.',
+      ],
+      [
+        'S\'il fait beau, je ferai une promenade en bateau.',
+        'إن كان الطقس جميلاً سأقوم بنزهة بالقارب.',
+        'If the weather is nice I will take a boat ride.',
+      ],
+    ]),
   ],
   [
     Word('pharmacie', 'صيدلية', 'pharmacy', 'health'),
